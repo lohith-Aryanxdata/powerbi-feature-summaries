@@ -4,7 +4,7 @@ A curated repository containing automatically synchronized Power BI feature summ
 
 ## Last Updated
 
-2026-11-30 05:23 UTC
+2026-12-01 13:17 UTC
 
 ## Source Repository
 
